@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-wave: wave 20s linear infinite;
+  --animate-wave-reverse: wave-reverse 20s linear infinite;
+}
+
+@keyframes wave {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes wave-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
